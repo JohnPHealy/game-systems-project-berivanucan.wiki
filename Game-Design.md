@@ -28,5 +28,5 @@ The game will use binaural sound (ASMR) to reflect on the psychology of the play
 
 ### References
 
-Monsters - https://www.mixamo.com/#/
-Textures - https://texturehaven.com/
+* Monsters - https://www.mixamo.com/#/
+* Textures - https://texturehaven.com/
