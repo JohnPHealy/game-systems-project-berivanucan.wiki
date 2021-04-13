@@ -4,7 +4,7 @@
 
 The Magician is my Final Project which includes the Maze Quest that I will present as my Final Assignment for this class. The game is a 3D, First Person Player, Puzzle and Adventure game. The main objective is to find all the symbols that would open the door to the magical school which the player would study later on (in my final project). 
 
-In the beginning, The Player is trapped inside a maze and to escape, she needs to find the Nordic symbols that opens their respective doors. She also must collect additional symbols that are needed for the final puzzle which requires to arrange the collected symbols as the game logo. 
+In the beginning, The Player is trapped inside a maze and to escape, she needs to find the Nordic symbols that opens their respective doors. She also must collect additional symbols that are needed for the final puzzle which requires to arrange the collected symbols as the game logo. I will add guiding objects inside the maze to help the player to locate herself where she was/is. So it will be less challenging or frustrating to find her way.
 
 ![The Maze](https://imgur.com/IC7WCXS.png)
 ![The Maze](https://imgur.com/Kva8pSt.png)
