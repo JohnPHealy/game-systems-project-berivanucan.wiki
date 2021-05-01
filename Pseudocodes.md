@@ -175,7 +175,94 @@ ENDUPDATE
 
 ENDCLASS
 
-               
+## GUIDE AI
+
+IMPORT System.Collections, UnityEngine, UnityEngine.AI
+
+PUBLIC CLASS GuideAI: MonoBehaviour
+
+        private GameObject player
+    	private Animator animator
+    	private Ray ray
+    	private RaycastHit hit
+   	private float maxDistanceToCheck 
+    	public float currentDistance
+    	private Vector3 checkDirection
+    	public NavMeshAgent
+    	public int currentTarget
+    	public Transform[] waypoints 
+    	
+
+AWAKE
+
+        animator = gameObject.GetComponent<Animator>()
+        navMeshAgent = gameObject.GetComponent<NavMeshAgent>()
+        waypoints = new Transform[15] {point1, point2, ... , point15}
+        currentTarget = 0 
+        currentTarget = 0
+        navMeshAgent.SetDestination(waypoints[currentTarget].position)
+ENDAWAKE
+
+FIXEDUPDATE
+
+        currentDistance = Vector3.Distance(player.transform.position, transform.position)
+        animator.SetFloat("playerDistance", currentDistance)
+        checkDirection = player.transform.position - transform.position
+        ray = new Ray(transform.position, checkDirection)
+    
+        IF (Physics.Raycast(ray, out hit, maxDistanceToCheck))
+        
+            IF (hit.collider.gameObject == player)
+            
+                animator.SetBool("isPlayerVisible", true);
+            
+            ELSE
+            
+                animator.SetBool("isPlayerVisible", false);
+            ENDELSE
+
+            ENDIF
+        
+        ELSE
+        
+            animator.SetBool("isPlayerVisible", false);
+        
+        ENDELSE
+
+        ENDIF
+        
+        distanceFromTarget = Vector3.Distance(waypoints[currentTarget].position, transform.position)
+        animator.SetFloat("distanceFromPoint", distanceFromTarget)
+
+ENDFIXEDUPDATE
+
+FUNCTION SETNEXTPOINT
+
+        SWITCH (currentTarget)
+        
+            case 0
+                currentTarget = 1
+                break
+            case 1
+                currentTarget = 2
+                break
+            case 2
+                currentTarget = 3
+                break
+            ...
+ 
+            case 15
+                currentTarget = 15
+                break
+
+        ENDSWITCH
+     
+        navMeshAgent.SetDestination(waypoints[currentTarget].position)
+
+ENDFUNCTION
+
+ENDCLASS
+       
 
 
 
