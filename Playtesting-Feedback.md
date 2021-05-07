@@ -5,3 +5,7 @@ I tested the game with 12 people, the most common answer for the most frustratin
 The most favorited aspects are the light magic, whispering voice at the background and the buddy AI. Play testers liked the dark atmosphere of the game and found the sound effects and voices strengthen the game design. Also, ability to lighten up the dark corners make the game more interesting. Most play testers found the familiar very cute and felt attached to her, easily understood her role in the game and complete the game much easily without frustration but with enough challenge. 
 
 I wanted to create a dark and thrilling game experience and all of the play testers scored the scared level 4 in the feedback form and described the game as "tense and thrilling" which was my intention.
+
+I published the game on itch.io and analytics are as the screenshot below
+
+![analytics](https://imgur.com/sF107cE.png)
