@@ -30,3 +30,5 @@ The game use binaural sound (ASMR) to reflect on the psychology of the player an
 * Textures - https://texturehaven.com/
 * Explosion SFX - https://freesound.org/people/LiamG_SFX/sounds/334234/
 * Light magic SFX - https://freesound.org/people/devilqube/sounds/370362/
+* Telekinesis inspiration = https://itnext.io/telekinesis-in-unity-part-4-gamedev-series-8cc110b8ab55
+* NPC AI inspiration= Unity 2017 Game AI Programming, Third Edition, Ray Barrera, Aung Sithu Kyaw, Thet Naing Swe
